@@ -1,0 +1,14 @@
+# Google OAuth secrets
+credentials.json
+tokens/
+
+# IntelliJ
+.idea/
+*.iml
+
+# Maven
+target/
+
+# MacOS system files
+.DS_Store
+
