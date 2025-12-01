@@ -1,5 +1,5 @@
 # Google OAuth secrets
-credentials.json
+src/main/resources/credentials.json
 tokens/
 
 # IntelliJ
